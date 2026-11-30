@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "30.11.2026, 03:45",
-  "wygenerowano_iso": "2026-11-30T02:45:24+00:00",
+  "wygenerowano": "30.11.2026, 13:58",
+  "wygenerowano_iso": "2026-11-30T12:58:50+00:00",
   "naglowek": "Brak ostrzeżeń",
   "klasa_statusu": "s0",
   "najwyzszy_stopien": 0,
@@ -22,6 +22,26 @@
       "przestarzale": false,
       "wiek": null,
       "okres": "do 01.12.2026, 00:59"
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Lidzbark, Jeleńska",
+      "opis": "PM2,5: 32 µg/m³, PM10: 43 µg/m³. Jakość powietrza jest średnia.",
+      "stopien": 1,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 31.69,
+        "pm10": 43.08,
+        "caqi": 51.7
+      },
+      "klucz": "2e143129402db1f8",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
     },
     {
       "zrodlo": "stopnie-alarmowe",
@@ -76,15 +96,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 24 µg/m³, PM10: 32 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 22 µg/m³, PM10: 28 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 24.03,
-        "pm10": 31.67,
-        "caqi": 40.06
+        "pm25": 22.06,
+        "pm10": 28.1,
+        "caqi": 36.77
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -95,36 +115,16 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 23 µg/m³, PM10: 29 µg/m³. Cóż... Bywało lepiej.",
-      "stopien": 0,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 22.6,
-        "pm10": 28.82,
-        "caqi": 37.67
-      },
-      "klucz": "20adfc0452bf8b12",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 18 µg/m³, PM10: 21 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 26 µg/m³, PM10: 34 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 18.18,
-        "pm10": 20.77,
-        "caqi": 30.3
+        "pm25": 26.09,
+        "pm10": 33.51,
+        "caqi": 43.48
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -136,15 +136,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 27 µg/m³, PM10: 36 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 28 µg/m³, PM10: 38 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 27.29,
-        "pm10": 36.2,
-        "caqi": 45.49
+        "pm25": 28.19,
+        "pm10": 38.14,
+        "caqi": 46.99
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -156,13 +156,13 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 28 km/h, suma opadów 0.0 mm. Temperatura od -7 do -2 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 30 km/h, suma opadów 0.0 mm. Temperatura od -7 do -2 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 28,
+        "maks_poryw_kmh": 30,
         "suma_opadow_mm": 0.0
       },
       "klucz": "8c15ed19d97c626d",
@@ -193,99 +193,99 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:25+00:00",
+      "pobrano": "2026-11-30T12:58:51+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:58"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:25+00:00",
+      "pobrano": "2026-11-30T12:58:52+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:58"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:28+00:00",
+      "pobrano": "2026-11-30T12:58:54+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:58"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:29+00:00",
+      "pobrano": "2026-11-30T12:58:54+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:58"
     },
     {
       "id": "stopnie-alarmowe",
       "nazwa": "Stopnie alarmowe",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:56+00:00",
+      "pobrano": "2026-11-30T12:59:17+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "z konfiguracji (aktualizacja ręczna), termin 30.11.2026 — za 0 dni — SPRAWDŹ PRZEDŁUŻENIE",
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:59"
     },
     {
       "id": "lasy",
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:56+00:00",
+      "pobrano": "2026-11-30T12:59:17+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:59"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:45:57+00:00",
+      "pobrano": "2026-11-30T12:59:18+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "30.11.2026, 03:45"
+      "pobrano_ladnie": "30.11.2026, 13:59"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:46:16+00:00",
+      "pobrano": "2026-11-30T12:59:35+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "30.11.2026, 03:46"
+      "pobrano_ladnie": "30.11.2026, 13:59"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-30T02:46:16+00:00",
+      "pobrano": "2026-11-30T12:59:35+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "30.11.2026, 03:46"
+      "pobrano_ladnie": "30.11.2026, 13:59"
     }
   ],
   "zrodla_niedostepne": [],
