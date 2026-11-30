@@ -1,28 +1,11 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "29.11.2026, 22:13",
-  "wygenerowano_iso": "2026-11-29T21:13:17+00:00",
+  "wygenerowano": "30.11.2026, 03:45",
+  "wygenerowano_iso": "2026-11-30T02:45:24+00:00",
   "naglowek": "Brak ostrzeżeń",
   "klasa_statusu": "s0",
   "najwyzszy_stopien": 0,
-  "zdarzenia": [
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Lidzbark",
-      "tytul": "Lidzbark mówi: STOP PRZEMOCY",
-      "opis": "Dziś ulice Lidzbarka połączył jeden ważny przekaz - nie ma zgody na przemoc. 25 listopada, w ramach Kampanii Białej Wstążki, ulicami naszego miasta przeszedł marsz, którego uczestnicy wspólnie wyrazili sprzeciw wobec przemocy w każdej postaci. To coś wię...",
-      "stopien": 0,
-      "obowiazuje_od": "2026-11-27T00:00:00+00:00",
-      "obowiazuje_do": null,
-      "link": "https://lidzbark.pl/images/article/2c653bbabae7c4c3219dfc2eea1e257f0f0d0377.jpeg",
-      "dodatkowe": {},
-      "klucz": "ad6aa7275df4c802",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 27.11.2026, 01:00"
-    }
-  ],
+  "zdarzenia": [],
   "stany": [
     {
       "zrodlo": "stopnie-alarmowe",
@@ -93,15 +76,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 24 µg/m³, PM10: 31 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 24 µg/m³, PM10: 32 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 23.76,
-        "pm10": 31.42,
-        "caqi": 39.6
+        "pm25": 24.03,
+        "pm10": 31.67,
+        "caqi": 40.06
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -113,15 +96,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 29 µg/m³, PM10: 41 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 23 µg/m³, PM10: 29 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 29.18,
-        "pm10": 41.3,
-        "caqi": 48.63
+        "pm25": 22.6,
+        "pm10": 28.82,
+        "caqi": 37.67
       },
       "klucz": "20adfc0452bf8b12",
       "przestarzale": false,
@@ -133,15 +116,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 22 µg/m³, PM10: 26 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 18 µg/m³, PM10: 21 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 21.65,
-        "pm10": 26.15,
-        "caqi": 36.09
+        "pm25": 18.18,
+        "pm10": 20.77,
+        "caqi": 30.3
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -153,15 +136,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 29 µg/m³, PM10: 39 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 27 µg/m³, PM10: 36 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 29.42,
-        "pm10": 39.2,
-        "caqi": 49.05
+        "pm25": 27.29,
+        "pm10": 36.2,
+        "caqi": 45.49
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -173,13 +156,13 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 36 km/h, suma opadów 0.0 mm. Temperatura od -6 do -3 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 28 km/h, suma opadów 0.0 mm. Temperatura od -7 do -2 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 36,
+        "maks_poryw_kmh": 28,
         "suma_opadow_mm": 0.0
       },
       "klucz": "8c15ed19d97c626d",
@@ -210,99 +193,99 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:18+00:00",
+      "pobrano": "2026-11-30T02:45:25+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:19+00:00",
+      "pobrano": "2026-11-30T02:45:25+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:23+00:00",
+      "pobrano": "2026-11-30T02:45:28+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:23+00:00",
+      "pobrano": "2026-11-30T02:45:29+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "stopnie-alarmowe",
       "nazwa": "Stopnie alarmowe",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:49+00:00",
+      "pobrano": "2026-11-30T02:45:56+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
-      "uwaga": "z konfiguracji (aktualizacja ręczna), termin 30.11.2026 — za 1 dni — SPRAWDŹ PRZEDŁUŻENIE",
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "uwaga": "z konfiguracji (aktualizacja ręczna), termin 30.11.2026 — za 0 dni — SPRAWDŹ PRZEDŁUŻENIE",
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "lasy",
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:49+00:00",
+      "pobrano": "2026-11-30T02:45:56+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:13:50+00:00",
+      "pobrano": "2026-11-30T02:45:57+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "29.11.2026, 22:13"
+      "pobrano_ladnie": "30.11.2026, 03:45"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:14:09+00:00",
+      "pobrano": "2026-11-30T02:46:16+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "29.11.2026, 22:14"
+      "pobrano_ladnie": "30.11.2026, 03:46"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-11-29T21:14:09+00:00",
+      "pobrano": "2026-11-30T02:46:16+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "29.11.2026, 22:14"
+      "pobrano_ladnie": "30.11.2026, 03:46"
     }
   ],
   "zrodla_niedostepne": [],
