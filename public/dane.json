@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "04.12.2026, 10:57",
-  "wygenerowano_iso": "2026-12-04T09:57:25+00:00",
+  "wygenerowano": "04.12.2026, 19:51",
+  "wygenerowano_iso": "2026-12-04T18:51:00+00:00",
   "naglowek": "Ostrzeżenie 2. stopnia — „iskra-2026” - powiatowe ćwiczenia w bryńsku.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
@@ -76,16 +76,36 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 32 µg/m³, PM10: 40 µg/m³. Jakość powietrza jest średnia.",
+      "tytul": "Lidzbark, Jeleńska",
+      "opis": "PM2,5: 40 µg/m³, PM10: 51 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 32.29,
-        "pm10": 40.05,
-        "caqi": 52.3
+        "pm25": 39.7,
+        "pm10": 51.16,
+        "caqi": 59.7
+      },
+      "klucz": "2e143129402db1f8",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Płośnica, Kościelna",
+      "opis": "PM2,5: 34 µg/m³, PM10: 44 µg/m³. Jakość powietrza jest średnia.",
+      "stopien": 1,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 34.26,
+        "pm10": 44.31,
+        "caqi": 54.26
       },
       "klucz": "2605d2be39163125",
       "przestarzale": false,
@@ -96,68 +116,16 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 34 µg/m³, PM10: 45 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 34.45,
-        "pm10": 45.23,
-        "caqi": 54.46
-      },
-      "klucz": "cfaea2a40ecaa59a",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "stopnie-alarmowe",
-      "charakter": "stan",
-      "typ": "Stopień alarmowy",
-      "tytul": "Obowiązuje stopień BRAVO",
-      "opis": "dopuszczenia pojazdów do ruchu. Hulajnogi elektryczne pod większym nadzorem 27.11.2026 W Ministerstwie Pracy oddaliśmy głos młodym 27.11.2026 Stopnie alarmowe BRAVO i BRAVO-CRP na terenie całego kraju wciąż obowiązują Ważne tematy Załóż profil zaufany Chcesz załatwiać online sprawy urzędowe – załóż profil zaufany. #pomagamukrainie Szukasz ratunku przed wojną? Chcesz wesprzeć uchodź",
-      "stopien": 1,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": "https://www.gov.pl/web/rcb/stopnie-alarmowe",
-      "dodatkowe": {},
-      "klucz": "9a82271785922f47",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "stopnie-alarmowe",
-      "charakter": "stan",
-      "typ": "Stopień alarmowy",
-      "tytul": "Obowiązuje stopień BRAVO-CRP",
-      "opis": "zenia pojazdów do ruchu. Hulajnogi elektryczne pod większym nadzorem 27.11.2026 W Ministerstwie Pracy oddaliśmy głos młodym 27.11.2026 Stopnie alarmowe BRAVO i BRAVO-CRP na terenie całego kraju wciąż obowiązują Ważne tematy Załóż profil zaufany Chcesz załatwiać online sprawy urzędowe – załóż profil zaufany. #pomagamukrainie Szukasz ratunku przed wojną? Chcesz wesprzeć uchodźców? Tu znaj",
-      "stopien": 1,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": "https://www.gov.pl/web/rcb/stopnie-alarmowe",
-      "dodatkowe": {},
-      "klucz": "d9c68fb1379f4432",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 20 µg/m³, PM10: 25 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 26 µg/m³, PM10: 36 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 19.56,
-        "pm10": 25.28,
-        "caqi": 32.61
+        "pm25": 26.05,
+        "pm10": 35.81,
+        "caqi": 43.42
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -168,18 +136,18 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 28 µg/m³, PM10: 38 µg/m³. Cóż... Bywało lepiej.",
+      "tytul": "Iłowo-Osada, Wyzwolenia",
+      "opis": "PM2,5: 26 µg/m³, PM10: 35 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 28.17,
-        "pm10": 37.78,
-        "caqi": 46.95
+        "pm25": 26.41,
+        "pm10": 35.44,
+        "caqi": 44.02
       },
-      "klucz": "20adfc0452bf8b12",
+      "klucz": "8839ac39f003b80b",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -226,52 +194,52 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:57:25+00:00",
+      "pobrano": "2026-12-04T18:51:01+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "04.12.2026, 10:57"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:57:26+00:00",
+      "pobrano": "2026-12-04T18:51:02+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "04.12.2026, 10:57"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:57:29+00:00",
+      "pobrano": "2026-12-04T18:51:05+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "04.12.2026, 10:57"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:59:21+00:00",
+      "pobrano": "2026-12-04T18:51:05+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "04.12.2026, 10:59"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "stopnie-alarmowe",
       "nazwa": "Stopnie alarmowe",
-      "ok": true,
-      "blad": null,
+      "ok": false,
+      "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 0,
+      "wiek_minut": 531,
       "nieaktualne": false,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -281,47 +249,49 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:59:23+00:00",
+      "pobrano": "2026-12-04T18:51:32+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "04.12.2026, 10:59"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:59:24+00:00",
+      "pobrano": "2026-12-04T18:51:34+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "04.12.2026, 10:59"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:59:46+00:00",
+      "pobrano": "2026-12-04T18:51:53+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "04.12.2026, 10:59"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-04T09:59:46+00:00",
+      "pobrano": "2026-12-04T18:51:53+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "04.12.2026, 10:59"
+      "pobrano_ladnie": "04.12.2026, 19:51"
     }
   ],
-  "zrodla_niedostepne": [],
+  "zrodla_niedostepne": [
+    "Stopnie alarmowe"
+  ],
   "zrodla_bez_danych": [],
   "atrybucja": [
     "Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy.",
