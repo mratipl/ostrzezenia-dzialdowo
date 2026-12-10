@@ -1,11 +1,27 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "10.12.2026, 06:47",
-  "wygenerowano_iso": "2026-12-10T05:47:10+00:00",
-  "naglowek": "Ostrzeżenie 2. stopnia — „iskra-2026” - powiatowe ćwiczenia w bryńsku.",
+  "wygenerowano": "10.12.2026, 22:59",
+  "wygenerowano_iso": "2026-12-10T21:59:26+00:00",
+  "naglowek": "Ostrzeżenie 2. stopnia — 80 000 zł na doposażenie jednostek osp z terenu gminy lidzbark w sprzęt niezbędny do prowadzenia działań ratowniczych, reagowania w sytuacjach zagrożenia oraz niesienia pomocy mieszkańcom.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
   "zdarzenia": [
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Lidzbark",
+      "tytul": "80 000 zł na doposażenie Jednostek OSP z terenu Gminy Lidzbark w sprzęt niezbędny do prowadzenia działań ratowniczych, reagowania w sytuacjach zagrożenia oraz niesienia pomocy mieszkańcom.",
+      "opis": "Wczoraj odbyło się przekazanie nowego sprzętu zakupionego dla jednostek z terenu Gminy Lidzbark w ramach Programu Ochrony Ludności i Obrony Cywilnej na lata 2025–2026. W spotkaniu uczestniczył Mateusz Szauer - Wicewojewoda Warmińsko-Mazurski . Dzięki poz...",
+      "stopien": 2,
+      "obowiazuje_od": "2026-12-10T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://lidzbark.pl/images/article/d8acc896c047d36ede20822d9dd76d99529dd83d.jpeg",
+      "dodatkowe": {},
+      "klucz": "caed698f1e70b5ad",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 10.12.2026, 01:00"
+    },
     {
       "zrodlo": "gminy",
       "charakter": "zdarzenie",
@@ -42,52 +58,20 @@
       "zrodlo": "imgw-meteo",
       "charakter": "zdarzenie",
       "typ": "Ostrzeżenie meteorologiczne",
-      "tytul": "Opady marznące",
-      "opis": "Miejscami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź. Opady będą powoli przemieszczać się z zachodu na wschód i występować przejściowo.",
+      "tytul": "Intensywne opady śniegu",
+      "opis": "Prognozowane są opady śniegu powodujące miejscami przyrost pokrywy śnieżnej od 10 cm do 15 cm.",
       "stopien": 1,
-      "obowiazuje_od": "2026-12-10 02:00:00",
-      "obowiazuje_do": "2026-12-10 09:00:00",
+      "obowiazuje_od": "2026-12-10 22:00:00",
+      "obowiazuje_do": "2026-12-11 12:00:00",
       "link": null,
       "dodatkowe": {
-        "prawdopodobienstwo": "70%",
+        "prawdopodobienstwo": "80%",
         "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie"
       },
-      "klucz": "7cc731b45a88c96b",
+      "klucz": "eb5d2cd84cc31609",
       "przestarzale": false,
       "wiek": null,
-      "okres": "od 10.12.2026, 03:00 do 10.12.2026, 10:00"
-    },
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Działdowo",
-      "tytul": "˝Przejrzeć gruźlicę – Porozumienie na rzecz profilaktyki gruźlicy˝ – nowa kampania edukacyjna",
-      "opis": "W odpowiedzi na potrzebę zwiększania świadomości społecznej powstała kampania edukacyjna „Przejrzeć gruźlicę – Porozumienie na rzecz profilaktyki gruźlicy”. Jej celem jest zwiększanie wiedzy na temat gruźlicy i utajonego zakażenia prątkami gruźlicy, promowanie wczesnej diagnostyki oraz skutecznej profilaktyki. Eksperci kampanii zwracają uwagę na objawy choroby, drogi zakażenia, znaczenie szybkiego",
-      "stopien": 0,
-      "obowiazuje_od": "2026-12-08T09:48:35+01:00",
-      "obowiazuje_do": null,
-      "link": "https://gminadzialdowo.pl/asp/pl_start.asp?typ=13&menu=10&artykul=2388&akcja=artykul",
-      "dodatkowe": {},
-      "klucz": "d5b937de1f0ffca3",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 08.12.2026, 09:48"
-    },
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Działdowo",
-      "tytul": "Parkinson w ruchu – bezpłatne filmy i porady ekspertów dla osób z chorobą Parkinsona",
-      "opis": "Ogólnopolska kampania „Parkinson w ruchu”, prowadzoną przez Śląskie Stowarzyszenie Parkinsona. Na stronie sport.razemzparkinsonem.pl osoby z chorobą Parkinsona i ich bliscy znajdą bezpłatne filmy i artykuły o bezpiecznej aktywności fizycznej.",
-      "stopien": 0,
-      "obowiazuje_od": "2026-12-08T09:09:14+01:00",
-      "obowiazuje_do": null,
-      "link": "https://gminadzialdowo.pl/asp/pl_start.asp?typ=13&menu=10&artykul=2387&akcja=artykul",
-      "dodatkowe": {},
-      "klucz": "3f50dd04467122c1",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 08.12.2026, 09:09"
+      "okres": "od 10.12.2026, 23:00 do 11.12.2026, 13:00"
     }
   ],
   "stany": [
@@ -95,18 +79,38 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 37 µg/m³, PM10: 51 µg/m³. Jakość powietrza jest średnia.",
+      "tytul": "Działdowo, Karłowicza",
+      "opis": "PM2,5: 36 µg/m³, PM10: 49 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 37.07,
-        "pm10": 50.78,
-        "caqi": 57.08
+        "pm25": 35.64,
+        "pm10": 48.87,
+        "caqi": 55.64
       },
-      "klucz": "2e143129402db1f8",
+      "klucz": "967d4314efe4ebf9",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Lidzbark, Jeleńska",
+      "opis": "PM2,5: 19 µg/m³, PM10: 26 µg/m³. Cóż... Bywało lepiej.",
+      "stopien": 0,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 19.33,
+        "pm10": 25.72,
+        "caqi": 32.22
+      },
+      "klucz": "20adfc0452bf8b12",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -116,17 +120,17 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 32 µg/m³, PM10: 42 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
+      "opis": "PM2,5: 16 µg/m³, PM10: 19 µg/m³. Cóż... Bywało lepiej.",
+      "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 31.56,
-        "pm10": 41.71,
-        "caqi": 51.57
+        "pm25": 15.59,
+        "pm10": 18.85,
+        "caqi": 26.0
       },
-      "klucz": "2605d2be39163125",
+      "klucz": "6370cff9d031f209",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -136,37 +140,17 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 31 µg/m³, PM10: 43 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 31.04,
-        "pm10": 42.98,
-        "caqi": 51.05
-      },
-      "klucz": "cfaea2a40ecaa59a",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 30 µg/m³, PM10: 42 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 24 µg/m³, PM10: 32 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 29.68,
-        "pm10": 41.76,
-        "caqi": 49.47
+        "pm25": 24.28,
+        "pm10": 31.74,
+        "caqi": 40.47
       },
-      "klucz": "2e29e490e7d89d48",
+      "klucz": "8839ac39f003b80b",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -176,14 +160,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 28 km/h, suma opadów 2.7 mm. Temperatura od -2 do 2 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 30 km/h, suma opadów 2.9 mm. Temperatura od -2 do 2 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 28,
-        "suma_opadow_mm": 2.7
+        "maks_poryw_kmh": 30,
+        "suma_opadow_mm": 2.9
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -213,44 +197,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:11+00:00",
+      "pobrano": "2026-12-10T21:59:30+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 22:59"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:12+00:00",
+      "pobrano": "2026-12-10T21:59:31+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 22:59"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:14+00:00",
+      "pobrano": "2026-12-10T21:59:35+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 22:59"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:15+00:00",
+      "pobrano": "2026-12-10T21:59:35+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 22:59"
     },
     {
       "id": "stopnie-alarmowe",
@@ -258,7 +242,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 8387,
+      "wiek_minut": 9360,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -268,44 +252,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:43+00:00",
+      "pobrano": "2026-12-10T22:01:10+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 23:01"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:47:44+00:00",
+      "pobrano": "2026-12-10T22:01:11+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "10.12.2026, 06:47"
+      "pobrano_ladnie": "10.12.2026, 23:01"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:48:04+00:00",
+      "pobrano": "2026-12-10T22:02:19+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
-      "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "10.12.2026, 06:48"
+      "uwaga": "3 z 7 serwisów — bez: Miasto Działdowo, Gmina Działdowo, Gmina Iłowo-Osada, Gmina Płośnica",
+      "pobrano_ladnie": "10.12.2026, 23:02"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T05:48:04+00:00",
+      "pobrano": "2026-12-10T22:02:19+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "10.12.2026, 06:48"
+      "pobrano_ladnie": "10.12.2026, 23:02"
     }
   ],
   "zrodla_niedostepne": [
