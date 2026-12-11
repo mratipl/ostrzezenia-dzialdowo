@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "10.12.2026, 22:59",
-  "wygenerowano_iso": "2026-12-10T21:59:26+00:00",
+  "wygenerowano": "11.12.2026, 12:29",
+  "wygenerowano_iso": "2026-12-11T11:29:44+00:00",
   "naglowek": "Ostrzeżenie 2. stopnia — 80 000 zł na doposażenie jednostek osp z terenu gminy lidzbark w sprzęt niezbędny do prowadzenia działań ratowniczych, reagowania w sytuacjach zagrożenia oraz niesienia pomocy mieszkańcom.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
@@ -55,23 +55,36 @@
       "okres": "od 03.12.2026, 01:00"
     },
     {
-      "zrodlo": "imgw-meteo",
+      "zrodlo": "gminy",
       "charakter": "zdarzenie",
-      "typ": "Ostrzeżenie meteorologiczne",
-      "tytul": "Intensywne opady śniegu",
-      "opis": "Prognozowane są opady śniegu powodujące miejscami przyrost pokrywy śnieżnej od 10 cm do 15 cm.",
-      "stopien": 1,
-      "obowiazuje_od": "2026-12-10 22:00:00",
-      "obowiazuje_do": "2026-12-11 12:00:00",
-      "link": null,
-      "dodatkowe": {
-        "prawdopodobienstwo": "80%",
-        "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie"
-      },
-      "klucz": "eb5d2cd84cc31609",
+      "typ": "Komunikat — Miasto Działdowo",
+      "tytul": "Zderzenie dwóch osobówek i ciężarówki w Narzymiu. Dwie osoby w szpitalu",
+      "opis": "Policja, straż pożarna i załogi pogotowia ratunkowego pracowały na miejscu zdarzenia drogowego, do którego doszło... Artykuł Zderzenie dwóch osobówek i ciężarówki w Narzymiu. Dwie osoby w szpitalu pochodzi z serwisu Działdowo.pl .",
+      "stopien": 2,
+      "obowiazuje_od": "2026-12-11T09:56:33+00:00",
+      "obowiazuje_do": null,
+      "link": "https://www.dzialdowo.pl/zderzenie-dwoch-osobowek-i-ciezarowki-w-narzymiu-dwie-osoby-w-szpitalu/?utm_source=rss&utm_medium=rss&utm_campaign=zderzenie-dwoch-osobowek-i-ciezarowki-w-narzymiu-dwie-osoby-w-szpitalu",
+      "dodatkowe": {},
+      "klucz": "5aba0bda71fa9077",
       "przestarzale": false,
       "wiek": null,
-      "okres": "od 10.12.2026, 23:00 do 11.12.2026, 13:00"
+      "okres": "od 11.12.2026, 10:56"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Działdowo",
+      "tytul": "Zmiana godzin pracy kasy – 16 grudnia 2026 r.",
+      "opis": "Informujemy, że dnia 16.12.2026 r. kasa w Urzędzie Gminy będzie czynna w godzinach 8.00 – 10.00. Przepraszamy za utrudnienia.",
+      "stopien": 1,
+      "obowiazuje_od": "2026-12-11T09:59:32+01:00",
+      "obowiazuje_do": null,
+      "link": "https://gminadzialdowo.pl/asp/pl_start.asp?typ=13&menu=10&artykul=2391&akcja=artykul",
+      "dodatkowe": {},
+      "klucz": "b8568a5b5f682c41",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 11.12.2026, 09:59"
     }
   ],
   "stany": [
@@ -80,17 +93,17 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 36 µg/m³, PM10: 49 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
+      "opis": "PM2,5: 12 µg/m³, PM10: 14 µg/m³. Wspaniałe powietrze!",
+      "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 35.64,
-        "pm10": 48.87,
-        "caqi": 55.64
+        "pm25": 11.83,
+        "pm10": 14.5,
+        "caqi": 19.73
       },
-      "klucz": "967d4314efe4ebf9",
+      "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -100,15 +113,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 19 µg/m³, PM10: 26 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 9 µg/m³, PM10: 11 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 19.33,
-        "pm10": 25.72,
-        "caqi": 32.22
+        "pm25": 8.99,
+        "pm10": 10.74,
+        "caqi": 14.99
       },
       "klucz": "20adfc0452bf8b12",
       "przestarzale": false,
@@ -120,15 +133,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 16 µg/m³, PM10: 19 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 13 µg/m³, PM10: 14 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 15.59,
-        "pm10": 18.85,
-        "caqi": 26.0
+        "pm25": 12.52,
+        "pm10": 14.33,
+        "caqi": 20.88
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -140,15 +153,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 24 µg/m³, PM10: 32 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 9 µg/m³, PM10: 11 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 24.28,
-        "pm10": 31.74,
-        "caqi": 40.47
+        "pm25": 9.2,
+        "pm10": 11.41,
+        "caqi": 15.34
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -160,14 +173,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 30 km/h, suma opadów 2.9 mm. Temperatura od -2 do 2 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 41 km/h, suma opadów 13.5 mm. Temperatura od -0 do 2 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 30,
-        "suma_opadow_mm": 2.9
+        "maks_poryw_kmh": 41,
+        "suma_opadow_mm": 13.5
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -197,44 +210,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T21:59:30+00:00",
+      "pobrano": "2026-12-11T11:29:46+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 22:59"
+      "pobrano_ladnie": "11.12.2026, 12:29"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T21:59:31+00:00",
+      "pobrano": "2026-12-11T11:29:47+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 22:59"
+      "pobrano_ladnie": "11.12.2026, 12:29"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T21:59:35+00:00",
+      "pobrano": "2026-12-11T11:29:50+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "10.12.2026, 22:59"
+      "pobrano_ladnie": "11.12.2026, 12:29"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T21:59:35+00:00",
+      "pobrano": "2026-12-11T11:29:51+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "10.12.2026, 22:59"
+      "pobrano_ladnie": "11.12.2026, 12:29"
     },
     {
       "id": "stopnie-alarmowe",
@@ -242,7 +255,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 9360,
+      "wiek_minut": 10170,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -252,44 +265,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T22:01:10+00:00",
+      "pobrano": "2026-12-11T11:30:22+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "10.12.2026, 23:01"
+      "pobrano_ladnie": "11.12.2026, 12:30"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T22:01:11+00:00",
+      "pobrano": "2026-12-11T11:30:24+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "10.12.2026, 23:01"
+      "pobrano_ladnie": "11.12.2026, 12:30"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T22:02:19+00:00",
+      "pobrano": "2026-12-11T11:30:48+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
-      "uwaga": "3 z 7 serwisów — bez: Miasto Działdowo, Gmina Działdowo, Gmina Iłowo-Osada, Gmina Płośnica",
-      "pobrano_ladnie": "10.12.2026, 23:02"
+      "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
+      "pobrano_ladnie": "11.12.2026, 12:30"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-10T22:02:19+00:00",
+      "pobrano": "2026-12-11T11:30:48+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "10.12.2026, 23:02"
+      "pobrano_ladnie": "11.12.2026, 12:30"
     }
   ],
   "zrodla_niedostepne": [
