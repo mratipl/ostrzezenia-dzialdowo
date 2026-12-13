@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "12.12.2026, 21:03",
-  "wygenerowano_iso": "2026-12-12T20:03:38+00:00",
+  "wygenerowano": "13.12.2026, 09:42",
+  "wygenerowano_iso": "2026-12-13T08:42:28+00:00",
   "naglowek": "Ostrzeżenie 2. stopnia — 80 000 zł na doposażenie jednostek osp z terenu gminy lidzbark w sprzęt niezbędny do prowadzenia działań ratowniczych, reagowania w sytuacjach zagrożenia oraz niesienia pomocy mieszkańcom.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
@@ -41,22 +41,6 @@
     {
       "zrodlo": "gminy",
       "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Rybno",
-      "tytul": "Ostrzeżenie meteorologiczne - opady marznące",
-      "opis": "03.12.2026 Ostrzeżenie meteorologiczne - opady marznące Instytut Meteorologii i Gospodarki Wodnej (IMGW-PIB) wydał ostrzeżenie meteorologiczne 1. stopnia przed opadami marznącymi dla powiatu działdowskiego. Czytaj więcej →",
-      "stopien": 2,
-      "obowiazuje_od": "2026-12-03T00:00:00+00:00",
-      "obowiazuje_do": null,
-      "link": "https://www.gminarybno.pl/artykul/ostrze-enie-meteorologiczne-opady-marzn-ce-4059eb",
-      "dodatkowe": {},
-      "klucz": "f72070992261a83f",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 03.12.2026, 01:00"
-    },
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
       "typ": "Komunikat — Gmina Działdowo",
       "tytul": "Zmiana godzin pracy kasy – 16 grudnia 2026 r.",
       "opis": "Informujemy, że dnia 16.12.2026 r. kasa w Urzędzie Gminy będzie czynna w godzinach 8.00 – 10.00. Przepraszamy za utrudnienia.",
@@ -69,25 +53,6 @@
       "przestarzale": false,
       "wiek": null,
       "okres": "od 11.12.2026, 09:59"
-    },
-    {
-      "zrodlo": "imgw-meteo",
-      "charakter": "zdarzenie",
-      "typ": "Ostrzeżenie meteorologiczne",
-      "tytul": "Oblodzenie",
-      "opis": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -4°C, temperatura minimalna przy gruncie około -6°C. Ujemna temperatura powietrza utrzymywać się będzie również w kolejnych dniach.",
-      "stopien": 1,
-      "obowiazuje_od": "2026-12-12 17:00:00",
-      "obowiazuje_do": "2026-12-13 00:00:00",
-      "link": null,
-      "dodatkowe": {
-        "prawdopodobienstwo": "80%",
-        "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie"
-      },
-      "klucz": "af980cefbfe21e6b",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 12.12.2026, 18:00 do 13.12.2026, 01:00"
     }
   ],
   "stany": [
@@ -95,16 +60,36 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Płośnica, Kościelna",
+      "opis": "PM2,5: 32 µg/m³, PM10: 40 µg/m³. Jakość powietrza jest średnia.",
+      "stopien": 1,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 32.43,
+        "pm10": 39.92,
+        "caqi": 52.43
+      },
+      "klucz": "2605d2be39163125",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 9 µg/m³, PM10: 11 µg/m³. Wspaniałe powietrze!",
+      "opis": "PM2,5: 5 µg/m³, PM10: 6 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 9.07,
-        "pm10": 10.78,
-        "caqi": 15.12
+        "pm25": 5.17,
+        "pm10": 6.32,
+        "caqi": 8.62
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -116,15 +101,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 17 µg/m³, PM10: 22 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 10 µg/m³, PM10: 12 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 17.12,
-        "pm10": 22.06,
-        "caqi": 28.53
+        "pm25": 10.09,
+        "pm10": 11.9,
+        "caqi": 16.83
       },
       "klucz": "20adfc0452bf8b12",
       "przestarzale": false,
@@ -135,36 +120,16 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 7 µg/m³, PM10: 8 µg/m³. Wspaniałe powietrze!",
-      "stopien": 0,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 7.1,
-        "pm10": 8.09,
-        "caqi": 11.84
-      },
-      "klucz": "6370cff9d031f209",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 20 µg/m³, PM10: 24 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 6 µg/m³, PM10: 7 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 19.88,
-        "pm10": 24.48,
-        "caqi": 33.13
+        "pm25": 5.7,
+        "pm10": 6.91,
+        "caqi": 9.51
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -176,14 +141,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 48 km/h, suma opadów 6.0 mm. Temperatura od -1 do 0 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 35 km/h, suma opadów 0.0 mm. Temperatura od -6 do -2 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 48,
-        "suma_opadow_mm": 6.0
+        "maks_poryw_kmh": 35,
+        "suma_opadow_mm": 0.0
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -213,44 +178,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:03:39+00:00",
+      "pobrano": "2026-12-13T08:42:29+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "12.12.2026, 21:03"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:03:39+00:00",
+      "pobrano": "2026-12-13T08:42:30+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "12.12.2026, 21:03"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:03:41+00:00",
+      "pobrano": "2026-12-13T08:42:32+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "12.12.2026, 21:03"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:03:41+00:00",
+      "pobrano": "2026-12-13T08:42:32+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "12.12.2026, 21:03"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "stopnie-alarmowe",
@@ -258,7 +223,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 12124,
+      "wiek_minut": 12883,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -268,44 +233,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:04:04+00:00",
+      "pobrano": "2026-12-13T08:42:56+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "12.12.2026, 21:04"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:04:05+00:00",
+      "pobrano": "2026-12-13T08:42:57+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "12.12.2026, 21:04"
+      "pobrano_ladnie": "13.12.2026, 09:42"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:04:22+00:00",
+      "pobrano": "2026-12-13T08:43:13+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "12.12.2026, 21:04"
+      "pobrano_ladnie": "13.12.2026, 09:43"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-12T20:04:22+00:00",
+      "pobrano": "2026-12-13T08:43:13+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "12.12.2026, 21:04"
+      "pobrano_ladnie": "13.12.2026, 09:43"
     }
   ],
   "zrodla_niedostepne": [
