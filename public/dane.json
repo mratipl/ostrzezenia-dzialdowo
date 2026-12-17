@@ -1,28 +1,93 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "17.12.2026, 17:40",
-  "wygenerowano_iso": "2026-12-17T16:40:57+00:00",
-  "naglowek": "Brak ostrzeżeń",
-  "klasa_statusu": "s0",
-  "najwyzszy_stopien": 0,
-  "zdarzenia": [],
+  "wygenerowano": "17.12.2026, 21:57",
+  "wygenerowano_iso": "2026-12-17T20:57:35+00:00",
+  "naglowek": "Ostrzeżenie 2. stopnia — na terenie gminy lidzbark rozpoczęło się znakowanie punktów schronienia.",
+  "klasa_statusu": "s2",
+  "najwyzszy_stopien": 2,
+  "zdarzenia": [
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Lidzbark",
+      "tytul": "Na terenie Gminy Lidzbark rozpoczęło się znakowanie punktów schronienia.",
+      "opis": "To miejsca, które w sytuacji zagrożenia mogą zapewnić mieszkańcom możliwość tymczasowego schronienia i zwiększyć ich bezpieczeństwo. Przeglądu obiektów i wskazania punktów schronienia dokonała Komenda Powiatowa Państwowej Straży Pożarnej w Działdowie. D...",
+      "stopien": 2,
+      "obowiazuje_od": "2026-12-16T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://lidzbark.pl/images/article/81caf0dcf9bbd5caac0a2da01891685a1354ed2d.jpeg",
+      "dodatkowe": {},
+      "klucz": "fde26f279373596e",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 16.12.2026, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Lidzbark",
+      "tytul": "Ogłaszamy przetarg ustny na sprzedaż samochodu specjalnego pożarniczego",
+      "opis": "Przedmiotem sprzedaży jest używany samochód GAZ-GAZELA, rok produkcji 2007. Cena wywoławcza: 10 000 zł brutto. Termin przetargu: 18 grudnia 2026 r. Godzina: 10:00 Miejsce: Urząd Miasta i Gminy w Lidzbarku, ul. Sądowa 21, pok. nr 14 (I piętro). Pojazd można ...",
+      "stopien": 2,
+      "obowiazuje_od": "2026-12-16T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://lidzbark.pl/images/article/4f630bc54d006313f6735912d78d29a35596a8cb.jpeg",
+      "dodatkowe": {},
+      "klucz": "f2d4faae4e8d6329",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 16.12.2026, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Lidzbark",
+      "tytul": "80 000 zł na doposażenie Jednostek OSP z terenu Gminy Lidzbark w sprzęt niezbędny do prowadzenia działań ratowniczych, reagowania w sytuacjach zagrożenia oraz niesienia pomocy mieszkańcom.",
+      "opis": "Wczoraj odbyło się przekazanie nowego sprzętu zakupionego dla jednostek z terenu Gminy Lidzbark w ramach Programu Ochrony Ludności i Obrony Cywilnej na lata 2025–2026. W spotkaniu uczestniczył Mateusz Szauer - Wicewojewoda Warmińsko-Mazurski . Dzięki poz...",
+      "stopien": 2,
+      "obowiazuje_od": "2026-12-10T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://lidzbark.pl/images/article/d8acc896c047d36ede20822d9dd76d99529dd83d.jpeg",
+      "dodatkowe": {},
+      "klucz": "caed698f1e70b5ad",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 10.12.2026, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Iłowo-Osada",
+      "tytul": "Godziny pracy Urzędu Gminy w Iłowie-Osadzie 21 grudnia 2026 r.",
+      "opis": "Informujemy, że w poniedziałek 21 grudnia 2026 r. Urząd Gminy w Iłowie-Osadzie będzie czynny w godzinach od 7:30 do 15:30. Za ewentualne utrudnienia przepraszamy.",
+      "stopien": 1,
+      "obowiazuje_od": "2026-12-17T08:29:34+01:00",
+      "obowiazuje_do": null,
+      "link": "https://www.ilowo-osada.pl/asp/pl_start.asp?typ=13&menu=1&artykul=1489&akcja=artykul",
+      "dodatkowe": {},
+      "klucz": "6d82ec1db7fbf3b8",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 17.12.2026, 08:29"
+    }
+  ],
   "stany": [
     {
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 38 µg/m³, PM10: 51 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
+      "opis": "PM2,5: 69 µg/m³, PM10: 84 µg/m³. Słaba jakość powietrza!",
+      "stopien": 2,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 37.65,
-        "pm10": 50.67,
-        "caqi": 57.66
+        "pm25": 68.73,
+        "pm10": 84.48,
+        "caqi": 81.25
       },
-      "klucz": "967d4314efe4ebf9",
+      "klucz": "0f638034e88d9183",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -32,17 +97,17 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 45 µg/m³, PM10: 54 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
+      "opis": "PM2,5: 57 µg/m³, PM10: 67 µg/m³. Słaba jakość powietrza!",
+      "stopien": 2,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 45.19,
-        "pm10": 54.23,
-        "caqi": 65.2
+        "pm25": 56.58,
+        "pm10": 66.88,
+        "caqi": 75.72
       },
-      "klucz": "2e143129402db1f8",
+      "klucz": "cdc4d8ce5af7d783",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -52,15 +117,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 46 µg/m³, PM10: 61 µg/m³. Jakość powietrza jest średnia.",
+      "opis": "PM2,5: 41 µg/m³, PM10: 54 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 46.24,
-        "pm10": 60.88,
-        "caqi": 66.24
+        "pm25": 40.79,
+        "pm10": 54.24,
+        "caqi": 60.8
       },
       "klucz": "cfaea2a40ecaa59a",
       "przestarzale": false,
@@ -72,15 +137,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 28 µg/m³, PM10: 36 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 29 µg/m³, PM10: 37 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 28.24,
-        "pm10": 36.2,
-        "caqi": 47.07
+        "pm25": 29.1,
+        "pm10": 37.43,
+        "caqi": 48.5
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -92,7 +157,7 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 28 km/h, suma opadów 0.1 mm. Temperatura od 0 do 3 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 28 km/h, suma opadów 0.1 mm. Temperatura od 1 do 3 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
@@ -129,44 +194,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:40:58+00:00",
+      "pobrano": "2026-12-17T20:57:36+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 17:40"
+      "pobrano_ladnie": "17.12.2026, 21:57"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:40:59+00:00",
+      "pobrano": "2026-12-17T20:57:36+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 17:40"
+      "pobrano_ladnie": "17.12.2026, 21:57"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:41:00+00:00",
+      "pobrano": "2026-12-17T20:57:39+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "17.12.2026, 17:41"
+      "pobrano_ladnie": "17.12.2026, 21:57"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:41:01+00:00",
+      "pobrano": "2026-12-17T20:57:40+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 17:41"
+      "pobrano_ladnie": "17.12.2026, 21:57"
     },
     {
       "id": "stopnie-alarmowe",
@@ -174,7 +239,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 19121,
+      "wiek_minut": 19378,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -184,44 +249,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:42:36+00:00",
+      "pobrano": "2026-12-17T20:58:07+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "17.12.2026, 17:42"
+      "pobrano_ladnie": "17.12.2026, 21:58"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:42:36+00:00",
+      "pobrano": "2026-12-17T20:58:08+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "17.12.2026, 17:42"
+      "pobrano_ladnie": "17.12.2026, 21:58"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:44:08+00:00",
+      "pobrano": "2026-12-17T20:58:29+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
-      "uwaga": "2 z 7 serwisów — bez: Gmina Działdowo, Gmina Lidzbark, Gmina Iłowo-Osada, Gmina Płośnica, Gmina Rybno",
-      "pobrano_ladnie": "17.12.2026, 17:44"
+      "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
+      "pobrano_ladnie": "17.12.2026, 21:58"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T16:44:08+00:00",
+      "pobrano": "2026-12-17T20:58:29+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "17.12.2026, 17:44"
+      "pobrano_ladnie": "17.12.2026, 21:58"
     }
   ],
   "zrodla_niedostepne": [
