@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "17.12.2026, 04:18",
-  "wygenerowano_iso": "2026-12-17T03:18:33+00:00",
+  "wygenerowano": "17.12.2026, 11:08",
+  "wygenerowano_iso": "2026-12-17T10:08:55+00:00",
   "naglowek": "Ostrzeżenie 2. stopnia — na terenie gminy lidzbark rozpoczęło się znakowanie punktów schronienia.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
@@ -55,23 +55,20 @@
       "okres": "od 10.12.2026, 01:00"
     },
     {
-      "zrodlo": "imgw-meteo",
+      "zrodlo": "gminy",
       "charakter": "zdarzenie",
-      "typ": "Ostrzeżenie meteorologiczne",
-      "tytul": "Gęsta mgła",
-      "opis": "Prognozuje się gęste mgły, w zasięgu których widzialność miejscami będzie wynosić poniżej 200 m.",
+      "typ": "Komunikat — Gmina Iłowo-Osada",
+      "tytul": "Godziny pracy Urzędu Gminy w Iłowie-Osadzie 21 grudnia 2026 r.",
+      "opis": "Informujemy, że w poniedziałek 21 grudnia 2026 r. Urząd Gminy w Iłowie-Osadzie będzie czynny w godzinach od 7:30 do 15:30. Za ewentualne utrudnienia przepraszamy.",
       "stopien": 1,
-      "obowiazuje_od": "2026-12-16 15:00:00",
-      "obowiazuje_do": "2026-12-17 10:00:00",
-      "link": null,
-      "dodatkowe": {
-        "prawdopodobienstwo": "80%",
-        "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie"
-      },
-      "klucz": "ae504828685adecb",
+      "obowiazuje_od": "2026-12-17T08:29:34+01:00",
+      "obowiazuje_do": null,
+      "link": "https://www.ilowo-osada.pl/asp/pl_start.asp?typ=13&menu=1&artykul=1489&akcja=artykul",
+      "dodatkowe": {},
+      "klucz": "6d82ec1db7fbf3b8",
       "przestarzale": false,
       "wiek": null,
-      "okres": "od 16.12.2026, 16:00 do 17.12.2026, 11:00"
+      "okres": "od 17.12.2026, 08:29"
     }
   ],
   "stany": [
@@ -80,15 +77,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 31 µg/m³, PM10: 43 µg/m³. Jakość powietrza jest średnia.",
+      "opis": "PM2,5: 36 µg/m³, PM10: 50 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 30.86,
-        "pm10": 43.14,
-        "caqi": 50.87
+        "pm25": 35.98,
+        "pm10": 50.17,
+        "caqi": 55.99
       },
       "klucz": "967d4314efe4ebf9",
       "przestarzale": false,
@@ -100,15 +97,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 32 µg/m³, PM10: 43 µg/m³. Jakość powietrza jest średnia.",
+      "opis": "PM2,5: 33 µg/m³, PM10: 45 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 31.9,
-        "pm10": 43.48,
-        "caqi": 51.91
+        "pm25": 32.77,
+        "pm10": 44.67,
+        "caqi": 52.78
       },
       "klucz": "2e143129402db1f8",
       "przestarzale": false,
@@ -119,18 +116,18 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 24 µg/m³, PM10: 29 µg/m³. Cóż... Bywało lepiej.",
-      "stopien": 0,
+      "tytul": "Iłowo-Osada, Wyzwolenia",
+      "opis": "PM2,5: 34 µg/m³, PM10: 46 µg/m³. Jakość powietrza jest średnia.",
+      "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 23.74,
-        "pm10": 29.28,
-        "caqi": 39.57
+        "pm25": 33.77,
+        "pm10": 46.43,
+        "caqi": 53.77
       },
-      "klucz": "6370cff9d031f209",
+      "klucz": "cfaea2a40ecaa59a",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -139,18 +136,18 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 27 µg/m³, PM10: 37 µg/m³. Cóż... Bywało lepiej.",
+      "tytul": "Płośnica, Kościelna",
+      "opis": "PM2,5: 23 µg/m³, PM10: 29 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 27.41,
-        "pm10": 36.59,
-        "caqi": 45.69
+        "pm25": 23.37,
+        "pm10": 29.13,
+        "caqi": 38.95
       },
-      "klucz": "8839ac39f003b80b",
+      "klucz": "6370cff9d031f209",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -197,44 +194,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:18:34+00:00",
+      "pobrano": "2026-12-17T10:08:56+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 04:18"
+      "pobrano_ladnie": "17.12.2026, 11:08"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:18:35+00:00",
+      "pobrano": "2026-12-17T10:08:56+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 04:18"
+      "pobrano_ladnie": "17.12.2026, 11:08"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:18:38+00:00",
+      "pobrano": "2026-12-17T10:08:59+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "17.12.2026, 04:18"
+      "pobrano_ladnie": "17.12.2026, 11:08"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:18:38+00:00",
+      "pobrano": "2026-12-17T10:09:00+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "17.12.2026, 04:18"
+      "pobrano_ladnie": "17.12.2026, 11:09"
     },
     {
       "id": "stopnie-alarmowe",
@@ -242,7 +239,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 18319,
+      "wiek_minut": 18729,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -252,44 +249,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:19:11+00:00",
+      "pobrano": "2026-12-17T10:09:34+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "17.12.2026, 04:19"
+      "pobrano_ladnie": "17.12.2026, 11:09"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:19:13+00:00",
+      "pobrano": "2026-12-17T10:09:35+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "17.12.2026, 04:19"
+      "pobrano_ladnie": "17.12.2026, 11:09"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:19:40+00:00",
+      "pobrano": "2026-12-17T10:10:03+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "17.12.2026, 04:19"
+      "pobrano_ladnie": "17.12.2026, 11:10"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-17T03:19:40+00:00",
+      "pobrano": "2026-12-17T10:10:03+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "17.12.2026, 04:19"
+      "pobrano_ladnie": "17.12.2026, 11:10"
     }
   ],
   "zrodla_niedostepne": [
