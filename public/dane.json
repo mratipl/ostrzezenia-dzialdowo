@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "22.12.2026, 04:58",
-  "wygenerowano_iso": "2026-12-22T03:58:07+00:00",
+  "wygenerowano": "22.12.2026, 12:16",
+  "wygenerowano_iso": "2026-12-22T11:16:24+00:00",
   "naglowek": "Ostrzeżenie 2. stopnia — na terenie gminy lidzbark rozpoczęło się znakowanie punktów schronienia.",
   "klasa_statusu": "s2",
   "najwyzszy_stopien": 2,
@@ -37,6 +37,38 @@
       "przestarzale": false,
       "wiek": null,
       "okres": "od 16.12.2026, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Rybno",
+      "tytul": "Wszystkie aktualności →",
+      "opis": "Bądź na bieżąco Informacje z gminy Wszystkie aktualności → 22.12.2026 Informacja o godzinach pracy Urzędu Gminy Rybno Informujemy, że w dniu 22 grudnia 2026 r. Urząd Gminy Rybno będzie czynny do godz. 14:45. Czytaj więcej → 22.12.2026 Szkolenie chemizacyjne w Rybnie – 4 stycznia 2027 r. Informujemy, że 4 stycznia 2027 r. o godz. 11:00 w sali sesyjnej Urzędu Gminy w Rybnie przy ul. Lubawskiej 15 od",
+      "stopien": 0,
+      "obowiazuje_od": "2026-12-22T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://www.gminarybno.pl/aktualnosci",
+      "dodatkowe": {},
+      "klucz": "80114557c3aa0c80",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 22.12.2026, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Rybno",
+      "tytul": "Szkolenie chemizacyjne w Rybnie – 4 stycznia 2027 r.",
+      "opis": "22.12.2026 Szkolenie chemizacyjne w Rybnie – 4 stycznia 2027 r. Informujemy, że 4 stycznia 2027 r. o godz. 11:00 w sali sesyjnej Urzędu Gminy w Rybnie przy ul. Lubawskiej 15 odbędzie się szkolenie chemizacyjne uzupełniające, dotyczące stosowania środków ochrony roślin. Czytaj więcej →",
+      "stopien": 0,
+      "obowiazuje_od": "2027-01-04T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://www.gminarybno.pl/artykul/szkolenie-chemizacyjne-w-rybnie-4-stycznia-2027-r-32302e",
+      "dodatkowe": {},
+      "klucz": "81183df30d794f40",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 04.01.2027, 01:00"
     }
   ],
   "stany": [
@@ -45,17 +77,17 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 33 µg/m³, PM10: 45 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
+      "opis": "PM2,5: 70 µg/m³, PM10: 90 µg/m³. Słaba jakość powietrza!",
+      "stopien": 2,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 32.9,
-        "pm10": 45.18,
-        "caqi": 52.91
+        "pm25": 70.12,
+        "pm10": 90.05,
+        "caqi": 81.88
       },
-      "klucz": "2e143129402db1f8",
+      "klucz": "cdc4d8ce5af7d783",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -65,15 +97,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 25 µg/m³, PM10: 34 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 18 µg/m³, PM10: 24 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 24.68,
-        "pm10": 33.79,
-        "caqi": 41.13
+        "pm25": 18.38,
+        "pm10": 23.6,
+        "caqi": 30.65
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -85,15 +117,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 21 µg/m³, PM10: 25 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 22 µg/m³, PM10: 27 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 20.73,
-        "pm10": 25.02,
-        "caqi": 34.55
+        "pm25": 21.97,
+        "pm10": 27.05,
+        "caqi": 36.62
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -105,15 +137,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 26 µg/m³, PM10: 34 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 25 µg/m³, PM10: 33 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 25.54,
-        "pm10": 34.48,
-        "caqi": 42.57
+        "pm25": 24.89,
+        "pm10": 33.36,
+        "caqi": 41.49
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -125,14 +157,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 25 km/h, suma opadów 6.0 mm. Temperatura od 4 do 5 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 21 km/h, suma opadów 4.5 mm. Temperatura od 4 do 5 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 25,
-        "suma_opadow_mm": 6.0
+        "maks_poryw_kmh": 21,
+        "suma_opadow_mm": 4.5
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -162,44 +194,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:09+00:00",
+      "pobrano": "2026-12-22T11:16:25+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:10+00:00",
+      "pobrano": "2026-12-22T11:16:25+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:13+00:00",
+      "pobrano": "2026-12-22T11:16:28+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:13+00:00",
+      "pobrano": "2026-12-22T11:16:28+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "stopnie-alarmowe",
@@ -207,7 +239,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 25558,
+      "wiek_minut": 25997,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -217,44 +249,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:49+00:00",
+      "pobrano": "2026-12-22T11:16:53+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:58:50+00:00",
+      "pobrano": "2026-12-22T11:16:53+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "22.12.2026, 04:58"
+      "pobrano_ladnie": "22.12.2026, 12:16"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:59:19+00:00",
+      "pobrano": "2026-12-22T11:17:10+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "6 z 7 serwisów — bez: Gmina Płośnica",
-      "pobrano_ladnie": "22.12.2026, 04:59"
+      "pobrano_ladnie": "22.12.2026, 12:17"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-22T03:59:19+00:00",
+      "pobrano": "2026-12-22T11:17:10+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "22.12.2026, 04:59"
+      "pobrano_ladnie": "22.12.2026, 12:17"
     }
   ],
   "zrodla_niedostepne": [
