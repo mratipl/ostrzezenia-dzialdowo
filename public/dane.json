@@ -1,43 +1,11 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "25.12.2026, 22:49",
-  "wygenerowano_iso": "2026-12-25T21:49:51+00:00",
-  "naglowek": "Ostrzeżenie 2. stopnia — na terenie gminy lidzbark rozpoczęło się znakowanie punktów schronienia.",
-  "klasa_statusu": "s2",
-  "najwyzszy_stopien": 2,
+  "wygenerowano": "26.12.2026, 03:02",
+  "wygenerowano_iso": "2026-12-26T02:02:41+00:00",
+  "naglowek": "Ostrzeżenie 1. stopnia — gęsta mgła",
+  "klasa_statusu": "s1",
+  "najwyzszy_stopien": 1,
   "zdarzenia": [
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Lidzbark",
-      "tytul": "Na terenie Gminy Lidzbark rozpoczęło się znakowanie punktów schronienia.",
-      "opis": "To miejsca, które w sytuacji zagrożenia mogą zapewnić mieszkańcom możliwość tymczasowego schronienia i zwiększyć ich bezpieczeństwo. Przeglądu obiektów i wskazania punktów schronienia dokonała Komenda Powiatowa Państwowej Straży Pożarnej w Działdowie. D...",
-      "stopien": 2,
-      "obowiazuje_od": "2026-12-16T00:00:00+00:00",
-      "obowiazuje_do": null,
-      "link": "https://lidzbark.pl/images/article/81caf0dcf9bbd5caac0a2da01891685a1354ed2d.jpeg",
-      "dodatkowe": {},
-      "klucz": "fde26f279373596e",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 16.12.2026, 01:00"
-    },
-    {
-      "zrodlo": "gminy",
-      "charakter": "zdarzenie",
-      "typ": "Komunikat — Gmina Lidzbark",
-      "tytul": "Ogłaszamy przetarg ustny na sprzedaż samochodu specjalnego pożarniczego",
-      "opis": "Przedmiotem sprzedaży jest używany samochód GAZ-GAZELA, rok produkcji 2007. Cena wywoławcza: 10 000 zł brutto. Termin przetargu: 18 grudnia 2026 r. Godzina: 10:00 Miejsce: Urząd Miasta i Gminy w Lidzbarku, ul. Sądowa 21, pok. nr 14 (I piętro). Pojazd można ...",
-      "stopien": 2,
-      "obowiazuje_od": "2026-12-16T00:00:00+00:00",
-      "obowiazuje_do": null,
-      "link": "https://lidzbark.pl/images/article/4f630bc54d006313f6735912d78d29a35596a8cb.jpeg",
-      "dodatkowe": {},
-      "klucz": "f2d4faae4e8d6329",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": "od 16.12.2026, 01:00"
-    },
     {
       "zrodlo": "imgw-meteo",
       "charakter": "zdarzenie",
@@ -79,56 +47,16 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 116 µg/m³, PM10: 146 µg/m³. Bardzo duże zanieczyszczenie!",
-      "stopien": 3,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 116.32,
-        "pm10": 146.48,
-        "caqi": 102.88
-      },
-      "klucz": "8bc70316368afecc",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 34 µg/m³, PM10: 46 µg/m³. Jakość powietrza jest średnia.",
-      "stopien": 1,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 34.13,
-        "pm10": 46.26,
-        "caqi": 54.14
-      },
-      "klucz": "cfaea2a40ecaa59a",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 16 µg/m³, PM10: 20 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 17 µg/m³, PM10: 21 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 16.11,
-        "pm10": 19.62,
-        "caqi": 26.85
+        "pm25": 17.38,
+        "pm10": 21.43,
+        "caqi": 28.98
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -139,18 +67,58 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 25 µg/m³, PM10: 30 µg/m³. Cóż... Bywało lepiej.",
+      "tytul": "Lidzbark, Jeleńska",
+      "opis": "PM2,5: 25 µg/m³, PM10: 34 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 24.66,
-        "pm10": 30.32,
-        "caqi": 41.1
+        "pm25": 25.35,
+        "pm10": 33.98,
+        "caqi": 42.26
+      },
+      "klucz": "20adfc0452bf8b12",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Płośnica, Kościelna",
+      "opis": "PM2,5: 14 µg/m³, PM10: 16 µg/m³. Wspaniałe powietrze!",
+      "stopien": 0,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 13.65,
+        "pm10": 16.02,
+        "caqi": 22.75
       },
       "klucz": "6370cff9d031f209",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Iłowo-Osada, Wyzwolenia",
+      "opis": "PM2,5: 15 µg/m³, PM10: 18 µg/m³. Cóż... Bywało lepiej.",
+      "stopien": 0,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 15.02,
+        "pm10": 18.17,
+        "caqi": 25.03
+      },
+      "klucz": "8839ac39f003b80b",
       "przestarzale": false,
       "wiek": null,
       "okres": ""
@@ -160,14 +128,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 20 km/h, suma opadów 2.6 mm. Temperatura od 3 do 4 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 26 km/h, suma opadów 0.1 mm. Temperatura od 2 do 4 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 20,
-        "suma_opadow_mm": 2.6
+        "maks_poryw_kmh": 26,
+        "suma_opadow_mm": 0.1
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -197,44 +165,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:49:52+00:00",
+      "pobrano": "2026-12-26T02:02:42+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "25.12.2026, 22:49"
+      "pobrano_ladnie": "26.12.2026, 03:02"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:49:52+00:00",
+      "pobrano": "2026-12-26T02:02:42+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "25.12.2026, 22:49"
+      "pobrano_ladnie": "26.12.2026, 03:02"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:49:55+00:00",
+      "pobrano": "2026-12-26T02:02:45+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "25.12.2026, 22:49"
+      "pobrano_ladnie": "26.12.2026, 03:02"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:49:55+00:00",
+      "pobrano": "2026-12-26T02:02:46+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "25.12.2026, 22:49"
+      "pobrano_ladnie": "26.12.2026, 03:02"
     },
     {
       "id": "stopnie-alarmowe",
@@ -242,7 +210,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 30950,
+      "wiek_minut": 31203,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -252,44 +220,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:55:45+00:00",
+      "pobrano": "2026-12-26T02:08:43+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "25.12.2026, 22:55"
+      "pobrano_ladnie": "26.12.2026, 03:08"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:55:46+00:00",
+      "pobrano": "2026-12-26T02:08:44+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "25.12.2026, 22:55"
+      "pobrano_ladnie": "26.12.2026, 03:08"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:55:57+00:00",
+      "pobrano": "2026-12-26T02:09:01+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "4 z 7 serwisów — bez: Gmina Działdowo, Gmina Iłowo-Osada, Gmina Płośnica",
-      "pobrano_ladnie": "25.12.2026, 22:55"
+      "pobrano_ladnie": "26.12.2026, 03:09"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-25T21:55:57+00:00",
+      "pobrano": "2026-12-26T02:09:01+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "25.12.2026, 22:55"
+      "pobrano_ladnie": "26.12.2026, 03:09"
     }
   ],
   "zrodla_niedostepne": [
