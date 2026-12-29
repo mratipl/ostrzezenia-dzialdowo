@@ -1,7 +1,7 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "29.12.2026, 03:46",
-  "wygenerowano_iso": "2026-12-29T02:46:15+00:00",
+  "wygenerowano": "29.12.2026, 11:28",
+  "wygenerowano_iso": "2026-12-29T10:28:25+00:00",
   "naglowek": "Brak ostrzeżeń",
   "klasa_statusu": "s0",
   "najwyzszy_stopien": 0,
@@ -29,15 +29,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 3 µg/m³, PM10: 4 µg/m³. Wspaniałe powietrze!",
+      "opis": "PM2,5: 5 µg/m³, PM10: 6 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 2.81,
-        "pm10": 3.62,
-        "caqi": 4.68
+        "pm25": 5.05,
+        "pm10": 6.17,
+        "caqi": 8.42
       },
       "klucz": "2e29e490e7d89d48",
       "przestarzale": false,
@@ -49,15 +49,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 3 µg/m³, PM10: 5 µg/m³. Wspaniałe powietrze!",
+      "opis": "PM2,5: 8 µg/m³, PM10: 10 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 3.23,
-        "pm10": 5.35,
-        "caqi": 5.4
+        "pm25": 7.7,
+        "pm10": 10.36,
+        "caqi": 12.83
       },
       "klucz": "20adfc0452bf8b12",
       "przestarzale": false,
@@ -69,15 +69,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 2 µg/m³, PM10: 2 µg/m³. Wspaniałe powietrze!",
+      "opis": "PM2,5: 8 µg/m³, PM10: 9 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 1.72,
-        "pm10": 2.42,
-        "caqi": 2.87
+        "pm25": 7.65,
+        "pm10": 9.07,
+        "caqi": 12.76
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -89,15 +89,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 2 µg/m³, PM10: 3 µg/m³. Wspaniałe powietrze!",
+      "opis": "PM2,5: 7 µg/m³, PM10: 9 µg/m³. Wspaniałe powietrze!",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 2.35,
-        "pm10": 3.39,
-        "caqi": 3.93
+        "pm25": 6.96,
+        "pm10": 8.87,
+        "caqi": 11.61
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -109,14 +109,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 51 km/h, suma opadów 2.0 mm. Temperatura od 4 do 5 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 53 km/h, suma opadów 3.6 mm. Temperatura od 4 do 5 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 51,
-        "suma_opadow_mm": 2.0
+        "maks_poryw_kmh": 53,
+        "suma_opadow_mm": 3.6
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -146,44 +146,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:16+00:00",
+      "pobrano": "2026-12-29T10:28:26+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:16+00:00",
+      "pobrano": "2026-12-29T10:28:27+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:20+00:00",
+      "pobrano": "2026-12-29T10:28:30+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:20+00:00",
+      "pobrano": "2026-12-29T10:28:30+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "stopnie-alarmowe",
@@ -191,7 +191,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 35566,
+      "wiek_minut": 36029,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -201,44 +201,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:43+00:00",
+      "pobrano": "2026-12-29T10:28:54+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:46:44+00:00",
+      "pobrano": "2026-12-29T10:28:55+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "29.12.2026, 03:46"
+      "pobrano_ladnie": "29.12.2026, 11:28"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:47:00+00:00",
+      "pobrano": "2026-12-29T10:29:11+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "4 z 7 serwisów — bez: Gmina Działdowo, Gmina Iłowo-Osada, Gmina Płośnica",
-      "pobrano_ladnie": "29.12.2026, 03:47"
+      "pobrano_ladnie": "29.12.2026, 11:29"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-29T02:47:00+00:00",
+      "pobrano": "2026-12-29T10:29:11+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "29.12.2026, 03:47"
+      "pobrano_ladnie": "29.12.2026, 11:29"
     }
   ],
   "zrodla_niedostepne": [
