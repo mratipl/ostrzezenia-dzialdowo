@@ -1,26 +1,42 @@
 {
   "powiat": "powiat działdowski",
-  "wygenerowano": "31.12.2026, 09:00",
-  "wygenerowano_iso": "2026-12-31T08:00:26+00:00",
-  "naglowek": "Ostrzeżenie 2. stopnia — wszystkie aktualności →",
-  "klasa_statusu": "s2",
-  "najwyzszy_stopien": 2,
+  "wygenerowano": "31.12.2026, 17:16",
+  "wygenerowano_iso": "2026-12-31T16:16:41+00:00",
+  "naglowek": "Brak ostrzeżeń",
+  "klasa_statusu": "s0",
+  "najwyzszy_stopien": 0,
   "zdarzenia": [
     {
       "zrodlo": "gminy",
       "charakter": "zdarzenie",
       "typ": "Komunikat — Gmina Rybno",
       "tytul": "Wszystkie aktualności →",
-      "opis": "Bądź na bieżąco Informacje z gminy Wszystkie aktualności → 30.12.2026 Informacja o godzinach pracy Urzędu Gminy Rybno Informujemy, że w dniu 31 grudnia 2026 r. (czwartek) Urząd Gminy Rybno będzie czynny do godziny 13:00. Czytaj więcej → 29.12.2026 Nowy lekki samochód ratowniczo-gaśniczy dla OSP Dębień W dniu 28 grudnia 2026 r. do Dębienia przybył nowy lekki samochód ratowniczo-gaśniczy, zakupiony ",
-      "stopien": 2,
-      "obowiazuje_od": "2026-12-31T00:00:00+00:00",
+      "opis": "Bądź na bieżąco Informacje z gminy Wszystkie aktualności → 31.12.2026 Odwołanie szkolenia chemizacyjnego w Rybnie Informujemy, że planowane na dzień 4 stycznia 2027 r. szkolenie chemizacyjne uzupełniające, dotyczące stosowania środków ochrony roślin, które miało odbyć się w sali sesyjnej Urzędu Gminy w Rybnie, zostało odwołane. Czytaj więcej → 30.12.2026 Informacja o godzinach pracy Urzędu Gminy R",
+      "stopien": 0,
+      "obowiazuje_od": "2027-01-04T00:00:00+00:00",
       "obowiazuje_do": null,
       "link": "https://www.gminarybno.pl/aktualnosci",
       "dodatkowe": {},
-      "klucz": "dd35b91c5a1c53ca",
+      "klucz": "31dd06112a29eba9",
       "przestarzale": false,
       "wiek": null,
-      "okres": "od 31.12.2026, 01:00"
+      "okres": "od 04.01.2027, 01:00"
+    },
+    {
+      "zrodlo": "gminy",
+      "charakter": "zdarzenie",
+      "typ": "Komunikat — Gmina Rybno",
+      "tytul": "Odwołanie szkolenia chemizacyjnego w Rybnie",
+      "opis": "31.12.2026 Odwołanie szkolenia chemizacyjnego w Rybnie Informujemy, że planowane na dzień 4 stycznia 2027 r. szkolenie chemizacyjne uzupełniające, dotyczące stosowania środków ochrony roślin, które miało odbyć się w sali sesyjnej Urzędu Gminy w Rybnie, zostało odwołane. Czytaj więcej →",
+      "stopien": 0,
+      "obowiazuje_od": "2027-01-04T00:00:00+00:00",
+      "obowiazuje_do": null,
+      "link": "https://www.gminarybno.pl/artykul/odwo-anie-szkolenia-chemizacyjnego-w-rybnie-8205ab",
+      "dodatkowe": {},
+      "klucz": "73c855bb9cea7770",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": "od 04.01.2027, 01:00"
     },
     {
       "zrodlo": "gminy",
@@ -44,16 +60,36 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Lidzbark, Jeleńska",
-      "opis": "PM2,5: 32 µg/m³, PM10: 42 µg/m³. Jakość powietrza jest średnia.",
+      "tytul": "Działdowo, Karłowicza",
+      "opis": "PM2,5: 31 µg/m³, PM10: 43 µg/m³. Jakość powietrza jest średnia.",
       "stopien": 1,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 32.44,
-        "pm10": 42.42,
-        "caqi": 52.45
+        "pm25": 31.27,
+        "pm10": 43.28,
+        "caqi": 51.28
+      },
+      "klucz": "967d4314efe4ebf9",
+      "przestarzale": false,
+      "wiek": null,
+      "okres": ""
+    },
+    {
+      "zrodlo": "airly",
+      "charakter": "stan",
+      "typ": "Jakość powietrza (czujnik lokalny)",
+      "tytul": "Lidzbark, Jeleńska",
+      "opis": "PM2,5: 30 µg/m³, PM10: 42 µg/m³. Jakość powietrza jest średnia.",
+      "stopien": 1,
+      "obowiazuje_od": null,
+      "obowiazuje_do": null,
+      "link": null,
+      "dodatkowe": {
+        "pm25": 30.46,
+        "pm10": 41.61,
+        "caqi": 50.46
       },
       "klucz": "2e143129402db1f8",
       "przestarzale": false,
@@ -64,36 +100,16 @@
       "zrodlo": "airly",
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
-      "tytul": "Działdowo, Karłowicza",
-      "opis": "PM2,5: 18 µg/m³, PM10: 22 µg/m³. Cóż... Bywało lepiej.",
-      "stopien": 0,
-      "obowiazuje_od": null,
-      "obowiazuje_do": null,
-      "link": null,
-      "dodatkowe": {
-        "pm25": 18.15,
-        "pm10": 21.5,
-        "caqi": 30.26
-      },
-      "klucz": "2e29e490e7d89d48",
-      "przestarzale": false,
-      "wiek": null,
-      "okres": ""
-    },
-    {
-      "zrodlo": "airly",
-      "charakter": "stan",
-      "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Płośnica, Kościelna",
-      "opis": "PM2,5: 19 µg/m³, PM10: 23 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 18 µg/m³, PM10: 20 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 19.24,
-        "pm10": 22.72,
-        "caqi": 32.07
+        "pm25": 17.55,
+        "pm10": 19.78,
+        "caqi": 29.25
       },
       "klucz": "6370cff9d031f209",
       "przestarzale": false,
@@ -105,15 +121,15 @@
       "charakter": "stan",
       "typ": "Jakość powietrza (czujnik lokalny)",
       "tytul": "Iłowo-Osada, Wyzwolenia",
-      "opis": "PM2,5: 17 µg/m³, PM10: 21 µg/m³. Cóż... Bywało lepiej.",
+      "opis": "PM2,5: 30 µg/m³, PM10: 40 µg/m³. Cóż... Bywało lepiej.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "pm25": 17.25,
-        "pm10": 21.09,
-        "caqi": 28.76
+        "pm25": 29.75,
+        "pm10": 39.83,
+        "caqi": 49.59
       },
       "klucz": "8839ac39f003b80b",
       "przestarzale": false,
@@ -125,14 +141,14 @@
       "charakter": "stan",
       "typ": "Prognoza",
       "tytul": "Najbliższe 24 godziny",
-      "opis": "Najsilniejszy prognozowany poryw 36 km/h, suma opadów 3.3 mm. Temperatura od 4 do 6 °C.",
+      "opis": "Najsilniejszy prognozowany poryw 35 km/h, suma opadów 3.2 mm. Temperatura od 4 do 6 °C.",
       "stopien": 0,
       "obowiazuje_od": null,
       "obowiazuje_do": null,
       "link": null,
       "dodatkowe": {
-        "maks_poryw_kmh": 36,
-        "suma_opadow_mm": 3.3
+        "maks_poryw_kmh": 35,
+        "suma_opadow_mm": 3.2
       },
       "klucz": "8c15ed19d97c626d",
       "przestarzale": false,
@@ -162,44 +178,44 @@
       "nazwa": "IMGW – ostrzeżenia meteorologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:28+00:00",
+      "pobrano": "2026-12-31T16:16:42+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:16"
     },
     {
       "id": "imgw-hydro",
       "nazwa": "IMGW – ostrzeżenia hydrologiczne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:29+00:00",
+      "pobrano": "2026-12-31T16:16:43+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:16"
     },
     {
       "id": "airly",
       "nazwa": "Airly – czujniki lokalne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:32+00:00",
+      "pobrano": "2026-12-31T16:16:45+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "czujniki niskokosztowe (nie referencyjne), 4 z 5 — część niedostępna",
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:16"
     },
     {
       "id": "open-meteo",
       "nazwa": "Open-Meteo – prognoza 24 h",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:32+00:00",
+      "pobrano": "2026-12-31T16:16:45+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": null,
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:16"
     },
     {
       "id": "stopnie-alarmowe",
@@ -207,7 +223,7 @@
       "ok": false,
       "blad": "wpisane stopnie wygasły 30.11.2026 — zaktualizuj STOPNIE_ALARMOWE i STOPNIE_OBOWIAZUJA_DO w konfiguracji",
       "pobrano": "2026-12-04T09:59:23+00:00",
-      "wiek_minut": 38761,
+      "wiek_minut": 39257,
       "nieaktualne": true,
       "uwaga": null,
       "pobrano_ladnie": "04.12.2026, 10:59"
@@ -217,44 +233,44 @@
       "nazwa": "Zagrożenie pożarowe lasu",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:57+00:00",
+      "pobrano": "2026-12-31T16:22:37+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "poza sezonem (stopnie ustalane od 1 marca do 30 września)",
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:22"
     },
     {
       "id": "pse",
       "nazwa": "PSE – bilans mocy",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:00:59+00:00",
+      "pobrano": "2026-12-31T16:22:38+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "wariant: plan koordynacyjny dobowy",
-      "pobrano_ladnie": "31.12.2026, 09:00"
+      "pobrano_ladnie": "31.12.2026, 17:22"
     },
     {
       "id": "gminy",
       "nazwa": "Serwisy starostwa i gmin",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:01:20+00:00",
+      "pobrano": "2026-12-31T16:22:50+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "4 z 7 serwisów — bez: Gmina Działdowo, Gmina Iłowo-Osada, Gmina Płośnica",
-      "pobrano_ladnie": "31.12.2026, 09:01"
+      "pobrano_ladnie": "31.12.2026, 17:22"
     },
     {
       "id": "wlasne",
       "nazwa": "Komunikaty własne",
       "ok": true,
       "blad": null,
-      "pobrano": "2026-12-31T08:01:20+00:00",
+      "pobrano": "2026-12-31T16:22:50+00:00",
       "wiek_minut": 0,
       "nieaktualne": false,
       "uwaga": "0 aktywnych z 0 w pliku",
-      "pobrano_ladnie": "31.12.2026, 09:01"
+      "pobrano_ladnie": "31.12.2026, 17:22"
     }
   ],
   "zrodla_niedostepne": [
